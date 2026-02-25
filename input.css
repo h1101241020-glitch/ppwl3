@@ -1,5 +1,8 @@
 @import "tailwindcss";
 
+/* Tambahkan baris ini agar class="dark" berfungsi di v4 */
+@custom-variant dark (&:where(.dark, .dark *));
+
 @layer components {
   /* Membuat custom component class untuk tombol tab yang berulang */
   .tab-btn-inactive {

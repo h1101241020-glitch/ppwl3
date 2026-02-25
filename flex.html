@@ -1,68 +1,51 @@
 <!DOCTYPE html>
-<html lang="id">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Praktikum 5 - Flexbox</title>
-    <link href="./output.css" rel="stylesheet">
-</head>
-<body>
-    <div class="flex flex-row gap-3 p-4">
-        <div class="bg-blue-400 p-4">Item 1</div>
-        <div class="bg-blue-400 p-4">Item 2</div>
-        <div class="bg-blue-400 p-4">Item 3</div>
-    </div>
-</body>
-</html>
-
-<!DOCTYPE html>
-<html lang="id">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Praktikum 6 - Responsive Layout</title>
-    <link href="./output.css" rel="stylesheet">
-</head>
-<body>
-    <h2 class="text-2xl font-bold p-4 text-center">Contoh Responsive Grid</h2>
-
-    <div class="grid grid-cols-1 md:grid-cols-3 gap-4 p-4">
-        
-        <div class="bg-red-500 p-10 text-white text-center rounded-lg shadow-md">Kotak Merah</div>
-        <div class="bg-green-500 p-10 text-white text-center rounded-lg shadow-md">Kotak Hijau</div>
-        <div class="bg-blue-500 p-10 text-white text-center rounded-lg shadow-md">Kotak Biru</div>
-        
-    </div>
-</body>
-</html>
-
-<!DOCTYPE html>
 <html lang="id" class="dark">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Praktikum Dark Mode</title>
+    <title>Praktikum Lengkap</title>
     <link href="./output.css" rel="stylesheet">
 </head>
-<body class="bg-white dark:bg-slate-900 text-black dark:text-white">
+
+<body class="bg-white dark:bg-slate-900 text-black dark:text-white transition-colors duration-300">
+
+    <div class="p-5 border-b border-gray-300 dark:border-gray-700">
+        <h2 class="text-xl font-bold mb-2"> KELAS PAK SYAHRU</h2>
+        <div class="flex flex-row gap-3 p-4 bg-gray-100 dark:bg-slate-800 rounded-lg">
+            <div class="bg-blue-400 p-4 text-black">Item 1</div>
+            <div class="bg-blue-400 p-4 text-black">Item 2</div>
+            <div class="bg-blue-400 p-4 text-black">Item 3</div>
+        </div>
+    </div>
+
+    <div class="p-5 border-b border-gray-300 dark:border-gray-700">
+        <h2 class="text-xl font-bold mb-2">Uji coba Praktikum PWL</h2>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-4 p-4 bg-gray-100 dark:bg-slate-800 rounded-lg">
+            <div class="bg-red-500 p-10 text-white text-center rounded-lg shadow-md">Kotak Merah</div>
+            <div class="bg-green-500 p-10 text-white text-center rounded-lg shadow-md">Kotak Hijau</div>
+            <div class="bg-blue-500 p-10 text-white text-center rounded-lg shadow-md">Kotak Biru</div>
+        </div>
+    </div>
+
     <div class="p-10">
         <h1 class="text-2xl font-bold">Uji Coba Dark Mode</h1>
-        <p>ECEK ECEK JAK</p>
+        <p class="mb-5">ECEK ECEK JAK (Perubahan ke dark mode nih bang)</p>
+
+        <div class="w-full max-w-md">
+            <div class="flex border-b border-gray-300 dark:border-gray-700">
+                <button class="px-4 py-2 text-sm font-medium border-b-2 border-blue-500 text-blue-600 dark:text-blue-400">
+                    Tab 1
+                </button>
+                
+                <button class="tab-btn-inactive">
+                    Tab 2
+                </button>
+                <button class="tab-btn-inactive">
+                    Tab 3
+                </button>
+            </div>
+        </div> 
     </div>
+
 </body>
 </html>
-
-<div class="w-full max-w-md p-5">
-    <div class="flex border-b border-gray-300">
-        <button class="px-4 py-2 text-sm font-medium border-b-2 border-blue-500 text-blue-600">
-            Tab 1
-        </button>
-        
-        <button class="tab-btn-inactive">
-            Tab 2
-        </button>
-        <button class="tab-btn-inactive">
-            Tab 3
-        </button>
-    </div>
-</div>
